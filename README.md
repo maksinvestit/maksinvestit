@@ -21,9 +21,9 @@ A working beta I designed and built independently. It brings trading data, deter
 
 *The application is invite-only. The case study is public; the implementation repository is private.*
 
-### [Product Memory Skills — open-source adaptation](https://github.com/maksinvestit/product-memory-skills)
+### [Product Memory Skills — product discovery workflows](https://github.com/maksinvestit/product-memory-skills)
 
-An attributed fork of [LLM-Wiki Skills by Nikita Pochaev](https://github.com/po4yka/llm-wiki-skills). My extension connects product research, hypotheses, decisions and experiment plans with source evidence and explicit uncertainty.
+My product-memory extension connects research, hypotheses, decisions and experiment plans with source evidence and explicit uncertainty. [MIT license](https://github.com/maksinvestit/product-memory-skills/blob/main/LICENSE).
 
 Includes a domain schema, three templates, a synthetic worked example and an answer-quality question set. Structural checks pass; no real-world adoption or measured productivity gain is claimed.
 
